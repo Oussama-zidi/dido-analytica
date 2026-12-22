@@ -6,13 +6,14 @@
   <title>Dido Analytica | Independent biostatistician for clinical research</title>
   <meta name="description" content="Independent biostatistician: sample size calculation, statistical sections of protocols, statistical analysis plans, analyses and reports for hospitals, biotechs and medtech companies.">
   <meta property="og:title" content="Dido Analytica | Biostatistics for clinical research">
-  <meta property="og:description" content="Protocols, statistical analysis plans and analyses for sponsors without an in-house biostatistician.">
+  <meta property="og:description" content="Sound statistical choices from the design stage, for studies that hold up all the way to publication.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="../assets/apple-touch-icon.png">
   <link rel="icon" href="../assets/embleme.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
   <link rel="alternate" hreflang="fr" href="../">
   <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/theme.js"></script>
 </head>
 <body>
 
@@ -27,6 +28,10 @@
       <a href="#about">About</a>
       <a class="cta" href="#contact">Contact</a>
       <a class="lang" href="../" hreflang="fr" lang="fr">FR</a>
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Light or dark theme">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+      </button>
     </nav>
   </div>
 </header>
@@ -38,7 +43,7 @@
       <div>
         <p class="tagline">Precision Is by Design.</p>
         <h1>Biostatistics for clinical research</h1>
-        <p class="lead">Sample size, statistical sections of protocols, statistical analysis plans and analyses: an experienced biostatistician for sponsors who do not have one in house.</p>
+        <p class="lead">Sound statistical choices from the design stage, for studies that hold up all the way to publication.</p>
         <div class="actions">
           <a class="btn btn-gold" href="#contact">Let's discuss your study</a>
           <a class="btn btn-outline" href="#services">See services</a>
@@ -48,72 +53,87 @@
         <img src="../assets/logo.svg" alt="Dido Analytica logo, Precision Is by Design.">
       </div>
     </div>
+    <div class="figures">
+      <div class="container">
+        <div class="figure"><strong>5+ years</strong><span>of biostatistics in clinical research</span></div>
+        <div class="figure"><strong>20+</strong><span>studies supported as statistician</span></div>
+        <div class="figure"><strong>3 settings</strong><span>medical device industry, hospital, public health</span></div>
+      </div>
+    </div>
   </section>
 
   <section id="services">
     <div class="container">
-      <p class="eyebrow">Services</p>
-      <h2>Clear assignments, from protocol to publication</h2>
-      <p class="section-intro">Every assignment comes with a quote detailed by activity. You know in advance what you will receive, when, and at what cost.</p>
+      <div class="section-head">
+        <p class="eyebrow">Services</p>
+        <h2>Clear assignments, from design to publication</h2>
+        <p class="section-intro">Every assignment comes with a quote detailed by activity. You know in advance what you will receive, when, and at what cost.</p>
+      </div>
       <div class="grid grid-3">
-        <article class="card">
+        <article class="card service">
+          <span class="num">01</span>
           <h3>Methodological advice</h3>
-          <p>A working session to frame your project before you start.</p>
+          <p>Frame your project before you start.</p>
           <ul>
+            <li>Sample size calculation</li>
             <li>Choice of design and primary endpoint</li>
             <li>Feasibility and assumptions</li>
             <li>Review of a letter of intent</li>
           </ul>
-          <p class="meta">Half a day</p>
+          <p class="meta">From half a day</p>
         </article>
-        <article class="card">
+        <article class="card service">
+          <span class="num">02</span>
           <h3>Protocol</h3>
           <p>The statistical part, ready for ethics committees and regulators.</p>
           <ul>
-            <li>Sample size calculation</li>
-            <li>Statistical considerations section</li>
-            <li>Statistical risk assessment</li>
+            <li><span class="nowrap">Statistical considerations</span></li>
+            <li>Statistical risk analysis</li>
             <li>List of protocol deviations</li>
           </ul>
-          <p class="meta">About 4 to 5 days</p>
+          <p class="meta">About 4 days</p>
         </article>
-        <article class="card">
+        <article class="card service">
+          <span class="num">03</span>
           <h3>Statistical analysis plan</h3>
-          <p>A complete SAP, written to ICH E9 and validated with you.</p>
+          <p>A complete SAP, written to ICH E9 and agreed with you.</p>
           <ul>
             <li>Populations, endpoints, methods</li>
             <li>Handling of missing data</li>
             <li>Table and figure shells</li>
           </ul>
-          <p class="meta">About 7 days, validation included</p>
+          <p class="meta">About 7 days, review included</p>
         </article>
-        <article class="card">
+        <article class="card service">
+          <span class="num">04</span>
           <h3>Analyses and report</h3>
           <p>Programming, results and statistical report.</p>
           <ul>
-            <li>Derived datasets and R programming</li>
+            <li>Programming in R</li>
             <li>Validated tables, listings and figures</li>
-            <li>Topline results, then the full report</li>
+            <li>Top-line results, then full report</li>
           </ul>
           <p class="meta">Depends on the study, on quote</p>
         </article>
-        <article class="card">
+        <article class="card service">
+          <span class="num">05</span>
           <h3>Publication</h3>
-          <p>Turning your results into a journal article.</p>
+          <p>Get your results into a scientific journal.</p>
           <ul>
             <li>Additional analyses</li>
-            <li>Methods and results sections</li>
+            <li>Methods and results sections, in English</li>
             <li>Responses to reviewers</li>
           </ul>
           <p class="meta">About 4 to 5 days</p>
         </article>
-        <article class="card">
+        <article class="card service">
+          <span class="num">06</span>
           <h3>DSMB and data management</h3>
           <p>An independent statistical view throughout the study.</p>
           <ul>
             <li>Independent DSMB statistician</li>
-            <li>Review of DMP and DVP</li>
-            <li>CRF review and eCRF testing</li>
+            <li>Review of the DMP and DVP</li>
+            <li>Review of CRFs and eCRF testing</li>
           </ul>
           <p class="meta">On quote</p>
         </article>
@@ -123,25 +143,27 @@
 
   <section id="method" class="alt">
     <div class="container">
-      <p class="eyebrow">Method</p>
-      <h2>How an assignment works</h2>
-      <p class="section-intro">Work is done remotely, with regular video calls. On-site meetings are possible in the Paris region and in north-eastern France.</p>
+      <div class="section-head">
+        <p class="eyebrow">Method</p>
+        <h2>How an assignment works</h2>
+        <p class="section-intro">Work is done remotely, with regular video calls. On-site meetings are possible in the Paris region.</p>
+      </div>
       <div class="grid grid-4 steps">
         <div class="step">
           <h3>First call</h3>
-          <p>A free 30-minute video call to understand your study and deadlines.</p>
+          <p>30 minutes by video, free of charge, to understand your study and deadlines.</p>
         </div>
         <div class="step">
           <h3>Detailed quote</h3>
-          <p>A day-by-day estimate per activity, with deliverables and timeline.</p>
+          <p>An estimate by activity, in days, with deliverables and timeline.</p>
         </div>
         <div class="step">
-          <h3>Delivery</h3>
-          <p>Regular checkpoints and documents reviewed with your team. Analyses in R, or in SAS on your own environment.</p>
+          <h3>Delivery of the work</h3>
+          <p>Regular check-ins and documents reviewed with your team. Analyses in R, or in SAS on your own environment.</p>
         </div>
         <div class="step">
-          <h3>Follow-up</h3>
-          <p>Validated deliverables, and support with questions from regulators, ethics committees or reviewers.</p>
+          <h3>Hand-over and follow-up</h3>
+          <p>Validated deliverables, and help answering ethics committees, regulators or manuscript reviewers.</p>
         </div>
       </div>
     </div>
@@ -149,57 +171,69 @@
 
   <section id="expertise">
     <div class="container">
-      <p class="eyebrow">Expertise</p>
-      <h2>Experience in industry, hospitals and academic research</h2>
-      <p class="section-intro">More than five years as a sponsor-side biostatistician, on drug trials, medical device investigations, hospital studies and large national studies in infectious diseases.</p>
-      <div class="grid grid-2">
-        <div class="card">
-          <h3>Study types</h3>
+      <div class="section-head">
+        <p class="eyebrow">Expertise</p>
+        <h2>Industry, hospital and public health research</h2>
+        <p class="section-intro">More than five years as a sponsor-side biostatistician, on drug trials, medical device investigations, hospital studies and large national infectious disease studies.</p>
+      </div>
+      <div class="expertise">
+        <div class="card highlight">
+          <h4>Key strength</h4>
+          <h3>Trials with complex designs</h3>
+          <p>Designs that need an experienced statistician, from design to report.</p>
           <ul class="tags">
-            <li>Interventional and non-interventional studies</li>
-            <li>Drug trials</li>
-            <li>Phase II, III and IV</li>
-            <li>Randomised trials</li>
-            <li>Single-arm studies</li>
-            <li>Observational studies</li>
-            <li>Multi-arm multi-stage designs (MAMS)</li>
+            <li>Multi-arm multi-stage (MAMS)</li>
             <li>Hierarchical composite endpoints</li>
             <li>Test-negative design</li>
             <li>Indirect comparisons</li>
+            <li>Drug trials</li>
           </ul>
         </div>
-        <div class="card">
-          <h3>Therapeutic areas</h3>
-          <ul class="tags">
-            <li>Dermatology and wound healing</li>
-            <li>Chronic wounds</li>
-            <li>Ophthalmology</li>
-            <li>Intensive care</li>
-            <li>Infectious diseases (HIV, influenza)</li>
-            <li>Vaccinology</li>
-            <li>Epidemiology</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>Regulatory framework</h3>
-          <ul class="tags">
-            <li>ICH E9</li>
-            <li>EU MDR 2017/745</li>
-            <li>ISO 14155</li>
-            <li>French CNIL reference methods MR001 and MR003</li>
-            <li>CDISC</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>Tools</h3>
-          <ul class="tags">
-            <li>R</li>
-            <li>Python</li>
-            <li>GitHub</li>
-            <li>CleanWeb</li>
-            <li>Ennov</li>
-            <li>Program validation</li>
-          </ul>
+        <div class="detail">
+          <div class="card">
+            <h4>Study types</h4>
+            <ul class="tags">
+              <li>French RIPH 2 and 3</li>
+              <li>Phases II, III and IV</li>
+              <li>Randomised trials</li>
+              <li>Single-arm studies</li>
+              <li>Observational studies</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4>Therapeutic areas</h4>
+            <ul class="tags">
+              <li>Dermatology and wound healing</li>
+              <li>Chronic wounds</li>
+              <li>Ophthalmology</li>
+              <li>Intensive care</li>
+              <li>Infectious diseases (HIV, influenza)</li>
+              <li>Vaccinology</li>
+              <li>Epidemiology</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4>Regulatory framework</h4>
+            <ul class="tags">
+              <li>ICH E9</li>
+              <li>Regulation (EU) 2017/745</li>
+              <li>ISO 14155</li>
+              <li>CNIL MR001 and MR003</li>
+              <li>CDISC</li>
+              <li>Ethics and ANSM submissions</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4>Tools</h4>
+            <ul class="tags">
+              <li>R</li>
+              <li>PASS</li>
+              <li>Python</li>
+              <li>GitHub</li>
+              <li>CleanWeb</li>
+              <li>Ennov</li>
+            </ul>
+          </div>
         </div>
       </div>
     </div>
@@ -207,38 +241,47 @@
 
   <section id="references" class="alt">
     <div class="container">
-      <p class="eyebrow">References</p>
-      <h2>Selected work</h2>
-      <div class="grid grid-2">
-        <article class="card">
-          <h3>Therapeutic trials with complex designs</h3>
-          <p>Statistician for the ANRS 0668s RHIVIERA03 HIV trial (multi-arm multi-stage design) at Inserm, and for the ECSIP study in Metz (hierarchical composite endpoint).</p>
+      <div class="section-head">
+        <p class="eyebrow">References</p>
+        <h2>Selected work</h2>
+      </div>
+      <div class="refs">
+        <article class="card feature">
+          <p class="big">20+</p>
+          <p class="lead-line">clinical studies supported as statistician. Two examples:</p>
+          <ul class="examples">
+            <li><strong>ANRS 0668s RHIVIERA03</strong><span>National HIV trial, multi-arm multi-stage design (Inserm).</span></li>
+            <li><strong>ECSIP</strong><span>National French RIPH study, hierarchical composite endpoint (Metz).</span></li>
+          </ul>
         </article>
-        <article class="card">
-          <h3>Hospital assignment</h3>
-          <p>Example assignment: statistical support for a research project at a healthcare institution in Metz, France.</p>
-        </article>
-        <article class="card">
-          <h3>French National Infectious Diseases Days 2026</h3>
-          <p>Oral presentation on 2024/2025 influenza vaccine effectiveness in hospitalised adults in France (ANRS 0285s RESPIVAC study).</p>
-          <p><a href="https://doi.org/10.1016/j.mmifmc.2026.04.011" rel="noopener">Read the abstract</a></p>
-        </article>
-        <article class="card">
-          <h3>Clinss, R package</h3>
-          <p>Sample size and power calculations by endpoint, design and hypothesis (superiority, non-inferiority, equivalence).</p>
-          <p><a href="https://github.com/Oussama-zidi/clinss" rel="noopener">View on GitHub</a></p>
-        </article>
+        <div class="refs-side">
+          <article class="card">
+            <h3>Hospital assignment</h3>
+            <p>Example assignment: statistical support for a research project at a healthcare institution in Metz, France.</p>
+          </article>
+          <article class="card">
+            <h3>French National Infectious Diseases Days 2026</h3>
+            <p>Oral presentation on 2024/2025 influenza vaccine effectiveness in hospitalised adults (ANRS 0285s RESPIVAC study).</p>
+            <a class="more" href="https://doi.org/10.1016/j.mmifmc.2026.04.011" rel="noopener">Read the abstract</a>
+          </article>
+          <article class="card">
+            <h3>Clinss, R package</h3>
+            <p>Sample size and power by endpoint, design and hypothesis (superiority, non-inferiority, equivalence).</p>
+            <a class="more" href="https://github.com/Oussama-zidi/clinss" rel="noopener">View on GitHub</a>
+          </article>
+        </div>
       </div>
     </div>
   </section>
 
   <section id="about">
     <div class="container about">
+      <img class="portrait" src="../assets/oussama-zidi.jpg" alt="Portrait of Oussama Zidi" width="284" height="426">
       <div>
         <p class="eyebrow">About</p>
         <h2>Oussama Zidi, biostatistician</h2>
         <p>I founded Dido Analytica in 2026 to give small sponsors the rigour of a biostatistics team, without having to hire one.</p>
-        <p>I have worked in the medical device industry (URGO RID), in a hospital (CHR Metz-Thionville) and in academic research (Inserm), across the whole life of a study: sample size, protocol, SAP, programming, reports, monitoring committees and publications.</p>
+        <p>I have worked in the medical device industry (URGO RID), in a hospital (CHR Metz-Thionville) and in public health research (Inserm), across the whole life of a study: sample size, protocol, SAP, programming, reports, monitoring committees and publications.</p>
         <p>I also teach statistics (mixed models, Bayesian statistics) at Institut Agro Dijon.</p>
         <p><a class="btn btn-gold" href="../assets/cv-oussama-zidi.pdf" target="_blank" rel="noopener">Download my CV (PDF, in French)</a></p>
       </div>
@@ -257,8 +300,7 @@
       <p>Describe your project in a few lines: study type, current stage, deadline. I reply within two working days to set up a first call.</p>
       <a class="btn btn-gold" href="mailto:didoanalytica@gmail.com?subject=Study%20project">Send an email</a>
       <p class="details">
-        <a href="mailto:didoanalytica@gmail.com">didoanalytica@gmail.com</a><br>
-        <a href="tel:+33605798869">+33 6 05 79 88 69</a>
+        <a href="mailto:didoanalytica@gmail.com">didoanalytica@gmail.com</a>
       </p>
     </div>
   </section>
